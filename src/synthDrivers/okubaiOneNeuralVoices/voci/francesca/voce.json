@@ -1,0 +1,11 @@
+{
+ "formato": 1,
+ "id": "francesca",
+ "nome": "Francesca",
+ "genere": "femminile",
+ "lingua": "it_IT",
+ "modello": "it_IT-francesca-medium",
+ "banca": "francesca.bin",
+ "versione": "0.1.0",
+ "fattore_velocita": 1
+}

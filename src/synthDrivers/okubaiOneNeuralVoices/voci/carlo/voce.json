@@ -1,0 +1,11 @@
+{
+ "formato": 1,
+ "id": "carlo",
+ "nome": "Carlo",
+ "genere": "maschile",
+ "lingua": "it_IT",
+ "modello": "it_IT-carlo-medium",
+ "banca": "carlo.bin",
+ "versione": "0.2.0",
+ "fattore_velocita": 1.04
+}

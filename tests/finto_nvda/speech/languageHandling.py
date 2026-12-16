@@ -1,0 +1,2 @@
+def shouldMakeLangChangeCommand():
+	return True

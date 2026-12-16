@@ -1,0 +1,558 @@
+# Lessico di pronuncia italiana per Okubai.One Neural Voices
+# Formato: parola<TAB>pronuncia
+# La pronuncia è scritta come la leggerebbe un italiano (l'accento grave o acuto indica la sillaba tonica)
+# oppure in fonemi tra barre, per esempio /ˈɛdʒ/.
+# Le parole sono confrontate senza distinguere maiuscole e minuscole.
+# --- Windows, Office e programmi
+file	fàil
+files	fàil
+desktop	dèsktop
+mouse	màus
+download	daunlòd
+downloads	daunlòd
+upload	aplòd
+wi-fi	uaifài
+wifi	uaifài
+bluetooth	/blˈutut/
+browser	bràuser
+password	pàssuord
+email	imèil
+e-mail	imèil
+mail	mèil
+gmail	gimèil
+hotmail	òtmeil
+account	accàunt
+link	lìnk
+online	onlàin
+offline	offlàin
+software	sòftuer
+hardware	àrduer
+app	àpp
+apps	àpp
+chat	ciàt
+cloud	clàud
+windows	uìndous
+microsoft	màicrossoft
+explorer	esplòrer
+chrome	cròm
+edge	/ˈɛdʒ/
+ok	okèi
+okay	okèi
+start	stàrt
+office	òffis
+word	uòrd
+excel	èxel
+powerpoint	pauerpòint
+outlook	àutluk
+onenote	uannòut
+onedrive	uandràiv
+teams	tìms
+team	tìm
+google	gùgol
+youtube	iutùb
+whatsapp	uotsàpp
+telegram	tèlegram
+zoom	zùm
+skype	scàip
+facebook	fèisbuc
+instagram	ìnstagram
+twitter	tuìtter
+tiktok	tictòc
+spotify	spotifài
+netflix	nètflics
+amazon	àmazon
+apple	èppol
+iphone	àifon
+ipad	àipad
+android	andròid
+samsung	sàmsung
+firefox	fàierfocs
+thunderbird	tànderberd
+notepad	nòtpad
+paint	pèint
+dropbox	dròpbocs
+yahoo	iàu
+copilot	còpailot
+cortana	cortàna
+alexa	alèxa
+dell	dèl
+inspiron	inspìron
+intel	ìntel
+core	còr
+jaws	giòs
+voiceover	voisòver
+talkback	/tˈɔlk bˈɛk/
+github	ghìtab
+linux	lìnucs
+# --- parole comuni dell'informatica
+computer	compiùter
+smartphone	smàrtfon
+tablet	tàblet
+laptop	lèptop
+notebook	nòtbuc
+display	displèi
+touch	/tˈatʃ/
+touchpad	/tˈatʃped/
+touchscreen	/tˈatʃskrin/
+screenshot	scrìnsciot
+screen	scrìn
+reader	rìder
+driver	dràiver
+update	apdèit
+upgrade	apgrèid
+backup	becàp
+reset	risèt
+login	lògin
+logout	logàut
+username	iusernèim
+nickname	nìcneim
+feedback	fìdbec
+like	làic
+follower	fòllouer
+podcast	pòdcast
+streaming	strìming
+playlist	plèilist
+player	plèier
+news	niùs
+newsletter	niuslètter
+weekend	uichènd
+shopping	sciòpping
+manager	mènager
+meeting	mìting
+call	còl
+privacy	pràivasi
+cookie	cùchi
+cookies	cùchis
+spam	spàm
+web	uèb
+website	uebsàit
+router	rùter
+server	sèrver
+smart	smàrt
+selfie	sèlfi
+post	pòst
+tag	tèg
+hashtag	ècstag
+emoji	emòji
+widget	uìdget
+plugin	plàghin
+add-on	edòn
+addon	edòn
+setup	setàp
+default	difòlt
+cache	/kˈɛʃ/
+bug	bàg
+password	pàssuord
+pin	pìn
+qr	cu erre
+# --- tasti
+enter	ènter
+backspace	becspèis
+delete	dilìt
+shift	scìft
+ctrl	contròl
+control	contròl
+alt	àlt
+altgr	alt gi erre
+esc	èsc
+escape	escèip
+tab	tàb
+home	òm
+end	ènd
+insert	insèrt
+space	spèis
+pgup	pèig ap
+pgdn	pèig dàun
+capslock	caps lòc
+numlock	num lòc
+# --- sigle lette all'italiana
+usb	u esse bì
+pdf	pi di èffe
+pc	pi cì
+nvda	enne vu di à
+tv	ti vù
+cd	ci dì
+dvd	di vu dì
+sms	esse emme èsse
+gps	gi pi èsse
+cpu	ci pi ù
+gpu	gi pi ù
+ram	ràm
+ssd	esse esse dì
+hdd	acca di dì
+hdmi	acca di emme ì
+vpn	vu pi ènne
+ip	i pì
+id	i dì
+url	u erre èlle
+www	vu vu vù
+http	acca ti ti pì
+https	acca ti ti pi èsse
+html	acca ti emme èlle
+jpg	gèipeg
+jpeg	gèipeg
+png	pi enne gì
+gif	gìf
+mp3	emme pi trè
+mp4	emme pi quàttro
+docx	doc ìcs
+doc	dòc
+xlsx	ics elle esse ìcs
+xls	ics elle èsse
+pptx	pi pi ti ìcs
+txt	ti ics tì
+tar	tàr
+exe	ècse
+dll	di elle èlle
+zip	dzìp
+iso	ìso
+# --- nomi
+sonarpad	sònarpad
+marika	màrika
+# --- unità di misura
+gb	gìga
+mb	mèga
+kb	chìlo
+tb	tèra
+ghz	gìga èrz
+mhz	mèga èrz
+mbps	mèga al secondo
+gbps	gìga al secondo
+search	/sˈɛrtʃ/
+# --- parole che eSpeak NG leggerebbe con la pronuncia inglese (it_list, _^_EN)
+amway	/ˈamwej/
+application	applichèiscion
+business	bìsines
+bye	bài
+byte	bàit
+cleaner	clìner
+deejay	digèi
+drive	dràiv
+english	/ˈiŋɡliʃ/
+free	frì
+girl	ghèrl
+happy	èppi
+jazz	gès
+macintosh	/mˈɛkintoʃ/
+my	mài
+new	niù
+python	pàiton
+smiley	smàili
+spacebar	spèisbar
+spacecraft	spèiscraft
+spanish	/spˈɛniʃ/
+speaker	spìcher
+street	strìt
+tweeter	tuìter
+wall	uòl
+walt	uòlt
+wave	uèiv
+way	uèi
+wireless	uàirles
+workspace	uorcspèis
+cambridge	/kˈɛjmbridʒ/
+commonwealth	commonuèlt
+hollywood	òlivud
+manchester	mènchester
+washington	uòscinton
+woodstock	uùdstoc
+yellowstone	ièlouston
+catherine	càterin
+chrysler	cràisler
+jackson	gècson
+james	gèims
+jane	gèin
+lauper	làuper
+lennon	lènnon
+mike	màic
+sean	sciòn
+shakespeare	scècspir
+# --- cartelle di Windows in inglese
+users	iùsers
+user	iùser
+documents	dòchiuments
+pictures	pìcciurs
+music	miùsic
+videos	vìdeos
+program	prògram
+appdata	àpp dèita
+system32	sìstem trentadue
+temp	tèmp
+roaming	ròming
+local	lòcal
+settings	sèttings
+kg	chilogrammi
+km	chilòmetri
+cm	centìmetri
+mm	millìmetri
+kmh	chilòmetri orari
+ml	millilitri
+# 0.8.1: nomi del progetto e parole inglesi frequenti, sempre con i suoni italiani
+okubai	/okubˈai/
+jared	/dʒˈared/
+one	/wˈan/
+samuel	/sˈamʊel/
+beatrice	/bˌeˈatrˈitʃe/
+beatrici	/bˌeˈatrˈitʃi/
+tomorrow	/tumˈɔro/
+adams	/ˈadams/
+# --- 0.8.6: app, servizi e termini di computer e telefoni (come li dice un italiano)
+linkedin	linchedìn
+waze	uèiz
+uber	ùber
+revolut	rèvolut
+airbnb	/ˈɛr bˈi ˈɛn bˈi/
+openai	open èi ài
+otp	o ti pì
+lte	elle ti è
+ios	ai o èsse
+macos	mac o èsse
+icloud	ai clàud
+toolbar	tùlbar
+taskbar	tàscbar
+docs	dòcs
+sheets	scìts
+slides	slàids
+chromecast	cromcàst
+paste	pèist
+copy	còpi
+cancel	cènsel
+undo	andù
+redo	ridù
+narrator	narrèitor
+hotspot	òtspot
+airplane	èrplein
+threads	trèds
+discord	dìscord
+twitch	/twˈitʃ/
+pinterest	pìnterest
+snapchat	snèpciat
+reddit	rèddit
+messenger	mèssenger
+disney	dìsni
+galaxy	ghèlaxi
+xiaomi	sciaòmi
+huawei	uauèi
+oppo	òppo
+motorola	motoròla
+playstation	pleistèiscion
+xbox	ics bòcs
+switch	/swˈitʃ/
+chatgpt	ciat gi pi tì
+gpt	gi pi tì
+gemini	gèmini
+siri	sìri
+maps	mèps
+play	plèi
+lens	lèns
+meet	mìt
+translate	trenslèit
+keyboard	kìbord
+headset	èdset
+headphones	èdfons
+airpods	èrpods
+smartwatch	/zmˈartwɔtʃ/
+homepage	/ˈɔmpejdʒ/
+popup	popàp
+pop-up	popàp
+macbook	mècbuc
+imac	ài mac
+ubuntu	ubùntu
+chromebook	cròmbuc
+calendar	càlendar
+contacts	còntacts
+gallery	ghèlleri
+notes	nòuts
+reminders	rimàinders
+wallet	uòllet
+fitness	fìtness
+health	èlt
+weather	uèder
+clock	clòc
+stocks	stòcs
+podcasts	pòdcast
+books	bùcs
+store	stòr
+appstore	ap stòr
+playstore	plei stòr
+forms	fòrms
+keep	chìp
+assistant	assìstant
+oneui	uan iu ài
+bixby	bìcsbi
+kindle	chìndol
+fire	fàier
+deezer	dìzer
+shazam	sciazàm
+audible	òdibol
+bluesky	blu scài
+mastodon	màstodon
+signal	sìgnal
+viber	vàiber
+wechat	ui ciàt
+webex	uèbecs
+slack	slèc
+trello	trèllo
+notion	nòscion
+evernote	èvernout
+sharepoint	sceerpòint
+access	ècses
+publisher	pàblisher
+visio	vìsio
+defender	difènder
+security	sechiùriti
+updates	apdèits
+insider	insàider
+preview	prìviu
+setting	sèttin
+panel	pènel
+task	tàsc
+wordpad	uòrdpad
+snipping	snìpping
+tool	tùl
+photos	fòtos
+groove	grùv
+gamebar	ghèim bar
+widgets	uìdgets
+bing	bìng
+duckduckgo	dac dac gòu
+vivaldi	vivàldi
+chromium	cròmium
+kids	chìds
+shorts	sciòrts
+reels	rìls
+stories	stòris
+story	stòri
+feed	fìd
+reel	rìl
+live	làiv
+direct	dirèct
+inbox	ìnbocs
+draft	dràft
+drafts	dràft
+sent	sènt
+trash	/trˈɛʃ/
+outbox	àutbocs
+forward	fòruard
+reply	riplài
+bcc	bi ci cì
+# --- 0.8.6 dall'app Android (lessico_android.tsv, lavoro_020)
+acer	/ˈatʃer/
+amd	/ˈa ˈɛmme dˈi/
+deliveroo	/deliverˈu/
+gboard	/dʒi bˈɔrd/
+moovit	/mˈuvit/
+nvidia	/envˈidia/
+# --- 0.8.7: nomi africani e arabi, come li dicono i telegiornali italiani
+lagos	làgos
+abuja	abùgia
+ahmed	àhmed
+haram	haràm
+hassan	hassàn
+hussein	/ussˈɛin/
+mohammed	moàmmed
+muhammad	moàmmad
+aisha	aìsha
+bashir	bashìr
+burhan	burhàn
+mugabe	mugàbe
+zulu	/dzˈulu/
+hausa	àusa
+fez	fès
+ouagadougou	/ʊaɡadˈuɡu/
+cotonou	cotonù
+ndjamena	/ndʒamˈɛna/
+freetown	frìtaun
+windhoek	/vˈindhʊk/
+yamoussoukro	/jamusˈukro/
+harare	/arˈare/
+hargheisa	/arɡˈɛjza/
+abidjan	abigiàn
+khartum	khartùm
+nouakchott	/nʊakʃˈɔt/
+tanzania	/tandzanˈia/
+mozambico	/mozambˈiko/
+sahel	sahèl
+johannesburg	/dʒoˈanːesbʊrk/
+libreville	/librevˈil/
+brazzaville	/bradzːavˈil/
+conakry	konakrì
+mauritius	/maʊrˈitsjus/
+nairobi	nairòbi
+rwanda	ruànda
+houthi	ùti
+huthi	ùti
+tchad	ciàd
+ouattara	/ʊatːˈara/
+kenyatta	kenyàtta
+persuadere	persuadére
+
+persuadendo	persuadéndo
+# --- 0.8.11: nomi di paesi, città e persone con l'accento giusto (eSpeak NG lo metteva altrove: etjˈɔpia, somˈalia, pˈanama)
+etiopia	etiopìa
+somalia	somalìa
+benin	benìn
+nepal	nepàl
+oman	omàn
+panama	panamà
+senegal	senegàl
+sudan	sudàn
+gabon	gabòn
+bangladesh	bangladèsh
+baku	bakù
+beirut	beirùt
+katmandu	katmandù
+islamabad	islamabàd
+montevideo	montevidèo
+hanoi	hanòi
+manila	manìla
+montreal	montreàl
+darfur	darfùr
+karachi	karàci
+marrakech	marrakèsh
+marrakesh	marrakèsh
+tangeri	tàngeri
+erevan	erevàn
+assuan	assuàn
+teheran	teheràn
+ibadan	ibadàn
+durban	dùrban
+melbourne	mèlburn
+ismail	ismaìl
+mubarak	mubàrak
+kabila	kabìla
+selam	selàm
+molgora	mòlgora
+pistoia	pistóia
+seneca	sèneca
+canova	canòva
+amerigo	amerìgo
+alcide	alcìde
+berenice	berenìce
+alarico	alarìco
+baldovino	baldovìno
+ulderico	ulderìco
+eracle	èracle
+decameron	decameròn
+turandot	turandòt
+malachia	malachìa
+gemona	gemóna
+# --- 0.8.12: finali in c/g letti k/g invece di c dolce, sc e g dolce (sopra: twitch, switch, smartwatch, search, trash, homepage); app e servizi
+satispay	satispèi
+dazn	/dadzˈɔn/
+schlein	/ʃlˈajn/
+macron	macròn
+fdi	èffe dì ì
+# --- 0.8.12 (30 nov): millisecondi (eSpeak dava una z dopo milli)
+millisecondi	/millisekˈondi/
+millisecondo	/millisekˈondo/
+# --- 0.8.12 (30 nov, ripresa): tasti e parole comuni lette all'inglese da eSpeak
+bloc	blòc
+fn	èffe enne
+java	giàva
+gitlab	ghìtlèb
+printscreen	print scrìn
+scrolllock	scroll lòc
+# --- 1 dic 2026 (passata): parole comuni con l accento sbagliato in eSpeak (paprika, eureka provate e tolte: Whisper 6->5)
+gomena	gòmena
+termite	tèrmite

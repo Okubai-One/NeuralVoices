@@ -1,0 +1,11 @@
+{
+ "formato": 1,
+ "id": "marta",
+ "nome": "Marta",
+ "genere": "femminile",
+ "lingua": "it_IT",
+ "modello": "it_IT-marta-medium",
+ "banca": "marta.bin",
+ "versione": "0.4.0",
+ "fattore_velocita": 1.15
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Okubai.One Neural Voices 0.4.0</title>
+</head>
+<body>
+<h1>Okubai.One Neural Voices 0.4.0</h1>
+<p>Okubai.One Neural Voices aggiunge a NVDA un sintetizzatore con voci neurali italiane naturali. Funziona offline: la sintesi avviene tutta sul tuo computer, senza internet e senza inviare testo a nessuno.</p>
+<p>Dalla versione 0.4.0 (di prova) il componente è diviso in due parti:</p>
+<ul>
+<li>il <strong>componente base</strong>, "Okubai.One Neural Voices", con il motore di sintesi e la voce <strong>Francesca</strong> (femminile, la voce predefinita);</li>
+<li>i <strong>pacchetti voce</strong>, uno per ogni altra voce, da installare solo se ti servono: <strong>Carlo</strong> (maschile), <strong>Elena</strong> (femminile), <strong>Bianca</strong> (femminile), <strong>Claudia</strong> (femminile), <strong>Davide</strong> (maschile), <strong>Emanuela</strong> (femminile), <strong>Giulio</strong> (maschile), <strong>Leonardo</strong> (maschile), <strong>Marta</strong> (femminile), <strong>Samantha</strong> (femminile) e <strong>Viola</strong> (femminile). Ogni pacchetto si chiama "Okubai.One Neural Voices – Voce" seguito dal nome della voce.</li>
+</ul>
+<p>Così il componente base resta leggero (circa 100 MB da scaricare) e ogni voce in più occupa circa 64 MB.</p>
+<p>Novità della 0.4.0: le nuove voci, i pacchetti voce separati e la velocità pareggiata: alla stessa impostazione di velocità tutte le voci parlano più o meno al passo di Francesca.</p>
+<p>Novità della 0.3.0: la nuova voce Elena; le maiuscole si sentono con un tono più alto anche quando la lettera ha un suono più soffiato; la lettera "u" di Carlo è più chiara.</p>
+<p>Novità della 0.2.0: la nuova voce Carlo e una pronuncia allineata all'app Okubai.One Neural Voices per Android 0.2.0 (euro negativi, migliaia separate da spazi, numeri di telefono, "collega" verbo e nome, nuove parole come millisecondi, Java e GitLab). Le due app pronunciano allo stesso modo.</p>
+
+<h2>Requisiti</h2>
+<ul>
+<li>NVDA 2026.1 o successivo (64 bit).</li>
+<li>Windows 10 o Windows 11, 64 bit.</li>
+<li>Circa 170 MB di spazio su disco per il componente base, più circa 64 MB per ogni pacchetto voce.</li>
+</ul>
+
+<h2>Installazione</h2>
+<ol>
+<li>Apri il file Okubai.One-Neural-Voices-0.4.0.nvda-addon (il componente base) e conferma l'installazione.</li>
+<li>Se vuoi altre voci oltre a Francesca, apri anche i loro pacchetti, per esempio Okubai.One-Neural-Voices-Voce-Marta-0.4.0.nvda-addon, e conferma ogni installazione. Puoi installarli insieme al componente base o in qualsiasi momento dopo.</li>
+<li>Riavvia NVDA quando te lo chiede: le voci dei pacchetti compaiono dopo il riavvio.</li>
+<li>Premi NVDA+Ctrl+S, scegli "Okubai.One Neural Voices" nell'elenco dei sintetizzatori e premi Invio.</li>
+<li>Con NVDA+Ctrl+V scegli la voce (Francesca e quelle dei pacchetti installati), la velocità, il tono e il volume.</li>
+</ol>
+
+<h2>Aggiungere o togliere una voce</h2>
+<ul>
+<li>Per aggiungere una voce apri il suo pacchetto voce e riavvia NVDA.</li>
+<li>Per togliere una voce, nello Store dei componenti aggiuntivi di NVDA (menu NVDA, Strumenti) scegli "Okubai.One Neural Voices – Voce" con il suo nome, poi Rimuovi (o Disattiva) e riavvia NVDA. Il componente base e le altre voci restano.</li>
+<li>Se togli o disattivi la voce che stavi usando, al riavvio NVDA torna a Francesca, che è sempre inclusa nel componente base.</li>
+<li>Un pacchetto voce da solo non fa nulla: serve il componente base Okubai.One Neural Voices 0.4.0 o successivo. Se togli il componente base, togli anche i pacchetti voce, che altrimenti restano inutilizzati.</li>
+</ul>
+
+<h2>Velocità uguale per tutte le voci</h2>
+<p>Le voci hanno un ritmo naturale diverso: alcune parlano più lentamente di altre. Ogni voce ha un suo fattore di velocità, così alla stessa impostazione di NVDA tutte parlano più o meno al passo di Francesca. Vale per le frasi e per le singole lettere. Se cambi voce non devi cambiare la velocità. Da una frase all'altra resta qualche piccola differenza dovuta all'intonazione.</p>
+
+<h2>Convive con altri sintetizzatori</h2>
+<p>Questo componente è completamente indipendente: ha un proprio nome, un proprio sintetizzatore e proprie cartelle, quindi non interferisce con altri componenti di sintesi vocale installati in NVDA, nemmeno con altri componenti di Okubai.One. Puoi passare da un sintetizzatore all'altro con NVDA+Ctrl+S. Le impostazioni di velocità, tono e volume sono distinte per ogni sintetizzatore.</p>
+
+<h2>Come legge</h2>
+<ul>
+<li>Legge sempre in italiano, anche quando un documento dichiara un'altra lingua. Mentre questo sintetizzatore è in uso NVDA non annuncia "lingua non supportata".</li>
+<li>Normalizzazione italiana: numeri, date, orari, importi, sigle, indirizzi web, percorsi di file, numeri romani, nomi di marchi e termini informatici sono letti come si pronunciano.</li>
+<li>Le maiuscole si sentono con un tono più alto (regolabile da NVDA, "Percentuale cambio di tono per le maiuscole").</li>
+<li>Con "Aumento di velocità" attivo si arriva a velocità molto alte.</li>
+<li>La voce si interrompe subito quando premi un tasto o ti sposti: le frasi lunghe sono generate a pezzi e quelle già udite si ritrovano in una memoria locale.</li>
+</ul>
+
+<h2>Dove sono i file</h2>
+<ul>
+<li>Memoria delle parole già preparate: nella cartella di configurazione di NVDA, okubaiOneNeuralVoices\cache. Si può cancellare in qualsiasi momento.</li>
+<li>Registro del motore di sintesi: okubaiOneNeuralVoices.log nella cartella temporanea di Windows (%TEMP%). Utile se la voce non parte.</li>
+<li>Voci dei pacchetti voce: dentro ogni pacchetto installato, nella cartella dei componenti aggiuntivi di NVDA (addons\okubaiOneNeuralVoicesVoce seguito dal nome, sottocartella okubaiOneNeuralVoices_voci).</li>
+<li>Voci aggiunte a mano (per le prove): una cartella per voce in okubaiOneNeuralVoices\voci, dentro la cartella di configurazione di NVDA.</li>
+</ul>
+
+<h2>Se qualcosa non va</h2>
+<ul>
+<li>Se all'avvio la voce impiega qualche secondo, è normale: il modello viene caricato e provato una volta.</li>
+<li>Se una voce che hai installato non compare, controlla che il suo pacchetto sia attivo nello Store dei componenti aggiuntivi e riavvia NVDA.</li>
+<li>Se il sintetizzatore non compare o non parte, apri il registro di NVDA (NVDA+F1) e il file okubaiOneNeuralVoices.log in %TEMP%.</li>
+<li>Se un antivirus blocca python.exe dentro la cartella del componente, aggiungila alle eccezioni: è il Python incluso che esegue il modello.</li>
+</ul>
+
+<h2>Licenza</h2>
+<p>Copyright (C) 2026 Okubai.One. Il codice è distribuito secondo i termini della GNU General Public License, versione 2 o successiva (file COPYING.txt). I riconoscimenti delle componenti di terze parti sono nel file LICENZE.txt nella cartella del componente.</p>
+</body>
+</html>

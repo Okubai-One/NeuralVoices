@@ -1,0 +1,55 @@
+Okubai.One Neural Voices - licenze e riconoscimenti
+===================================================
+
+Okubai.One Neural Voices
+  Copyright (C) 2026 Okubai.One
+  Il codice del componente (driver, motore, pronuncia, lessico, omografi) è distribuito
+  secondo i termini della GNU General Public License, versione 2 o (a vostra scelta)
+  qualsiasi versione successiva. Testo completo: COPYING.txt.
+
+La voce Francesca
+  Modello in formato ONNX, architettura VITS del progetto Piper (licenza MIT,
+  licenze/Piper-MIT.txt; https://github.com/OHF-Voice/piper1-gpl). Deriva dal modello italiano
+  "it_IT paola medium" di rhasspy/piper-checkpoints (MIT; dati CC0 di Nabu Casa; modello di
+  partenza addestrato su Hi-Fi TTS, licenza Creative Commons Attribution 4.0 - Bernard Gordon
+  et al.), riaddestrato da Okubai.One nel 2026 su audio preparato per questo progetto.
+  Nessun dato di addestramento è incluso nel componente.
+
+eSpeak NG
+  Licenza: GNU General Public License, versione 3 o successiva (licenze/GPL-3.0.txt).
+  https://github.com/espeak-ng/espeak-ng
+  Il componente NON include eSpeak NG: usa la libreria espeak.dll e i dati espeak-ng-data
+  già installati con NVDA, solo per trascrivere il testo in fonemi.
+
+Sonic
+  Licenza: Apache License 2.0 (licenze/Apache-2.0.txt). https://github.com/waywardgeek/sonic
+  Il componente NON include Sonic: usa la libreria sonic.dll installata con NVDA per
+  cambiare velocità e tono.
+
+ONNX Runtime 1.32.0
+  Copyright (c) Microsoft Corporation. Licenza MIT (licenze/onnxruntime-MIT.txt).
+  Le licenze delle componenti di terze parti sono nel file ThirdPartyNotices.txt della
+  cartella python/Lib/site-packages/onnxruntime.
+
+NumPy 2.5.5
+  Licenza BSD a 3 clausole (licenze/numpy-BSD.txt). NumPy include OpenBLAS (BSD) e altre
+  librerie elencate in python/Lib/site-packages/numpy-2.5.5.dist-info.
+
+Python 3.13.17 (distribuzione "embeddable" ufficiale per Windows)
+  Copyright (c) Python Software Foundation. Licenza PSF (licenze/Python-PSF.txt).
+
+Librerie Microsoft Visual C++ (msvcp140.dll, msvcp140_1.dll, msvcp140_2.dll)
+  File ridistribuibili di Microsoft Visual C++, non modificati, distribuiti secondo i
+  termini indicati in python/LICENSE-msvc-runtime.txt.
+
+Liste di parole per la memoria locale (motore/parole_ui.txt, motore/parole_frequenti.txt)
+  Contengono frasi della traduzione italiana di NVDA (NV Access e traduttori, GNU General
+  Public License versione 2) e parole comuni contate sulle frasi italiane di Mozilla Common
+  Voice (CC0 1.0).
+
+Nomi italiani di simboli ed emoji (motore/caratteri_it.tsv)
+  Tabella ricavata da due fonti:
+  - il file dei simboli italiano di NVDA (locale/it/symbols.dic), Copyright (C) NV Access
+    Limited e collaboratori, GNU General Public License versione 2;
+  - le annotazioni italiane dei dati Unicode CLDR (nomi delle emoji e dei simboli),
+    Copyright (C) Unicode, Inc., licenza Unicode (licenze/Unicode-3.0.txt).

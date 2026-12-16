@@ -1,0 +1,18 @@
+# Okubai.One Neural Voices - simboli in italiano (integra il dizionario italiano di NVDA)
+# Copyright (C) 2026 Okubai.One
+# Distribuito secondo i termini della GNU General Public License, versione 2 o successiva.
+# Solo i simboli che in NVDA restano in inglese o mancano nel dizionario italiano.
+# I livelli non indicati restano quelli di NVDA.
+
+symbols:
+# identificatore	sostituzione	livello	conserva
+&	e commerciale
+¬	negazione
+\t	tabulazione
+∖	differenza insiemistica	none
+≻	è preferito a	none
+⌘	tasto comando del Mac	none
+⌥	tasto opzione del Mac	none
+；	punto e virgola pieno	most
+？	punto di domanda pieno	all
+‐	trattino	most	always

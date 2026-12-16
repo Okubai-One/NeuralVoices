@@ -1,0 +1,11 @@
+{
+ "formato": 1,
+ "id": "elena",
+ "nome": "Elena",
+ "genere": "femminile",
+ "lingua": "it_IT",
+ "modello": "it_IT-elena-medium",
+ "banca": "elena.bin",
+ "versione": "0.3.0",
+ "fattore_velocita": 1.27
+}

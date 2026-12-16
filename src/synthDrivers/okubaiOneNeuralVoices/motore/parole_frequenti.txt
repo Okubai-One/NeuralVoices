@@ -1,0 +1,3502 @@
+# Okubai.One Neural Voices - parole e frasi preparate sul computer nei momenti di pausa
+# Fonti: traduzione italiana di NVDA (GPL) e frasi italiane di Common Voice (CC0).
+sconosciuto
+definizione
+pedice
+apice
+finestra
+barra del titolo
+riquadro
+dialogo
+casella di controllo
+pulsante radio
+testo
+editazione
+pulsante
+barra dei menu'
+elemento di menu'
+menu
+casella combinata
+elenco
+elemento di elenco
+grafico
+fumetto di aiuto
+suggerimento
+link
+visualizzazione ad albero
+elemento della visualizzazione ad albero
+tab
+pagina
+cursore d'avanzamento
+barra di avanzamento
+barra di scorrimento
+barra di stato
+tabella
+cella
+colonna
+riga
+frame
+barra degli strumenti
+intestazione colonna
+intestazione riga
+pulsante con menù a discesa
+orologio
+separatore
+form
+intestazione
+intestazione 1
+intestazione 2
+intestazione 3
+intestazione 4
+intestazione 5
+intestazione 6
+paragrafo
+blocco tra virgolette
+intestazione tabella
+corpo della tabella
+piede della tabella
+documento
+animazione
+applicazione
+casella
+gruppo
+pagina proprietà
+canvas
+didascalia
+elemento di menu' attivabile
+data modificabile
+icona
+riquadro cartelle
+oggetto
+fine nota
+pié di pagina
+nota a margine
+riquadro trasparente
+mappa immagine
+finestra di immissione
+etichetta
+nota
+voce di menù a scelta singola
+pannello a più livelli
+oggetto ridondante
+pannello radice
+barra editazione
+terminale
+righello
+pannello a scorrimento
+sezione
+forma
+pannello multifunzione
+visualizzazione
+menu fluttuante
+frame testo
+interruttore
+bordo
+circonflesso
+carattere
+cursore
+diagramma
+quadrante
+elenco a discesa
+pulsante multifunzione
+pulsante di menu'
+griglia con pulsante con menu a discesa
+matematica
+presa
+campo tasto di scelta rapida
+indicatore
+pulsante spin
+suono
+spazio vuoto
+pulsante visualizzazione ad albero
+Indirizzo ip
+icona desktop
+riquadro desktop
+iiquadro opzione
+selezione colore
+selezione file
+riempitore
+pannello
+editazione password
+selezione carattere
+nome carattere
+dimensione carattere
+grassetto
+corsivo
+sottolineato
+colore in primo piano
+colore di sfondo
+stile
+rientranza
+allineamento
+avviso
+griglia di dati
+elemento di dati
+elemento di intestazione
+sfoglia
+calendario
+video
+audio
+elemento del grafico
+cancellato
+inserito
+punto di riferimento
+articolo
+regione
+figura
+evidenziato
+occupato
+commento
+attivato
+disattivato
+non disponibile
+selezionato
+premuto
+parzialmente attivato
+parzialmente premuto
+sola lettura
+espanso
+non espanso
+invisibile
+visitato
+collegato
+sottomenu
+protetto
+richiesto
+defunct
+voce non valida
+modale
+con completamento automatico
+multi linea
+a icona
+fuori Schermo
+selezionabile
+evidenziabile
+cliccabile
+modificabile
+attivabile
+trascinabile
+trascinamento
+rilascia
+ordinato
+ordinato in senso ascendente
+ordinato in senso discendente
+contiene una descrizione
+fisso
+con formula
+contiene commenti
+oscurato
+ritagliato
+sporgente
+non protetta
+con nota
+apre una finestra di dialogo
+apre una griglia a comparsa
+apre un elenco
+apre una visualizzazione ad albero
+interno
+multi-selezione
+non selezionato
+non premuto
+non attivato
+trascinamento eseguito
+indietro
+avanti
+aggiorna
+browser stop
+pagina di ricerca
+preferiti
+home page
+muto
+abbassa il volume
+alza il Volume
+traccia successiva
+traccia precedente
+stop
+play pausa
+email
+media Player
+applicazione personalizzata 1
+applicazione personalizzata 2
+backspace
+blocca Maiuscole
+ctrl
+alt
+maiusc
+tasto windows
+invio
+invio del tastierino numerico
+esc
+spazio
+pagina su
+pagina giù
+fine
+inizio
+cancella
+canc del tastierino numerico
+freccia sinistra
+freccia destra
+freccia su
+freccia giù
+tasto applicazioni
+num lock
+stampa Schermo
+scroll lock
+quattro del tastierino numerico
+sei del tastierino numerico
+otto del tastierino numerico
+due del tastierino numerico
+nove del tastierino numerico
+tre del tastierino numerico
+uno del tastierino numerico
+sette del tastierino numerico
+cinque del tastierino numerico
+barra del tastierino numerico
+asterisco del tastierino numerico
+meno del tastierino numerico
+più del tastierino numerico
+punto del tastierino numerico
+insert del tastierino numerico
+numLock zero del tastierino numerico
+numLock uno del tastierino numerico
+numLock due del tastierino numerico
+numLock tre del tastierino numerico
+numLock quattro del tastierino numerico
+numLock cinque del tastierino numerico
+numLock sei del tastierino numerico
+numLock sette del tastierino numerico
+numLock otto del tastierino numerico
+numLock nove del tastierino numerico
+insert
+control sinistro
+control destro
+tasto windows sinistro
+shift sinistro
+shift destro
+alt sinistro
+alt destro
+tasto windows destro
+interruzione
+dettagli
+vuoto
+nessuno
+spenta
+bip
+parlare
+su richiesta
+nessun rientro
+selezione cancellata
+con dettagli
+interruzione sezione continua
+interruzione di sezione nuova colonna
+interruzione di sezione nuova pagina
+interruzione di sezione pagine pari
+interruzione di sezione pagine dispari
+interruzione colonna
+stile predefinito
+non ci sono righe nei bordi
+non inserito
+non cancellato
+marcato
+non marcato
+non evidenziato
+enfatizzato
+non enfatizzato
+non grassetto
+non corsivo
+barrato doppio
+barrato
+non barrato
+non sottolineato
+nascosto
+visibile
+rientro a sinistra
+nessun rientro a sinistra
+rientro a destra
+nessun rientro a destra
+rientro sporgente
+nessun rientro sporgente
+rientro prima riga
+nessun rientro prima riga
+con commento bozza
+con commento risolto
+fuori commento
+segnalibro
+fuori dal segnalibro
+errore di ortografia
+fuori dall'errore di ortografia
+errore grammaticale
+fuori dall'errore grammaticale
+fuori tabella
+Non in una cella della tabella
+Bordo della tabella
+vai alla riga successiva della tabella
+vai alla riga precedente della tabella
+vai alla prima riga della tabella
+vai all'ultima riga della tabella
+vai alla prima colonna della tabella
+vai all'ultima colonna della tabella
+tabelle di layout disattivate
+tabelle di layout attivate
+testo normale
+xx-piccolo
+x-piccolo
+piccolo
+medio
+grande
+x-grande
+xx-grande
+xxx-grande
+più grande
+più piccolo
+allineamento a sinistra
+allineamento centrato
+allineamento a destra
+allineamento giustificato
+allineamento distribuito
+allineamento centrato alla selezione
+allineamento generale
+allineamento riempi
+allineato in alto verticalmente
+allineato al centro verticalmente
+allineato in basso verticalmente
+allineamento giustificato verticale
+allineamento distribuito verticalmente
+ok
+annulla
+applica
+chiudi
+salva
+salva con nome
+apri
+nuovo
+elimina
+rinomina
+copia
+incolla
+taglia
+seleziona tutto
+annulla operazione
+ripeti
+sì
+no
+successivo
+precedente
+cerca
+trova
+sostituisci
+stampa
+esci
+guida
+informazioni
+opzioni
+impostazioni
+proprietà
+file
+modifica
+visualizza
+inserisci
+formato
+strumenti
+aiuto
+cronologia
+download
+segnalibri
+schede
+nuova scheda
+chiudi scheda
+start
+menu start
+desktop
+barra delle applicazioni
+area di notifica
+cestino
+questo pc
+esplora file
+documenti
+immagini
+musica
+disco locale
+pannello di controllo
+centro notifiche
+impostazioni rapide
+wi-fi
+bluetooth
+volume
+batteria
+data e ora
+lingua
+tastiera
+schermo
+rete
+accesso rapido
+raccolta
+cartella
+nuova cartella
+file di testo
+collegamento
+nome
+data ultima modifica
+tipo
+dimensione
+elementi
+elemento
+barra degli indirizzi
+campo di ricerca
+ricerca
+risultati della ricerca
+nessun risultato
+caricamento
+caricamento in corso
+attendere
+posta in arrivo
+posta inviata
+bozze
+posta indesiderata
+rispondi
+rispondi a tutti
+inoltra
+invia
+allegato
+allega file
+destinatario
+mittente
+messaggio
+elenco puntato
+elenco numerato
+immagine
+revisioni
+riga vuota
+maiuscolo
+maiuscole
+fine riga
+inizio riga
+fine del documento
+inizio del documento
+deselezionato
+modalità navigazione
+modalità focus
+fuori da elenco
+fuori dalla tabella
+fuori da frame
+fuori dal gruppo
+livello
+di
+su
+notifica
+errore
+attenzione
+conferma
+completato
+operazione completata
+riprova
+accetta
+rifiuta
+continua
+installa
+disinstalla
+connesso
+disconnesso
+disponibile
+in linea
+non in linea
+attivo
+disattivo
+acceso
+spento
+abilitato
+disabilitato
+intestazione livello 1
+intestazione livello 2
+intestazione livello 3
+intestazione livello 4
+intestazione livello 5
+intestazione livello 6
+livello 1
+livello 2
+livello 3
+livello 4
+livello 5
+livello 6
+livello 7
+livello 8
+livello 9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+Senza etichetta
+Navigazione con lettere singole attivata
+Non supportato in questo documento
+Attiva l'oggetto attuale nel documento
+default
+vai all'intestazione successiva
+nessuna intestazione successiva
+vai all'intestazione precedente
+nessuna intestazione precedente
+Intestazioni
+vai alla tabella successiva
+nessuna tabella successiva
+vai alla tabella precedente
+nessuna tabella precedente
+tabelle
+vai al link successivo
+nessun link successivo
+vai al link precedente
+nessun link precedente
+vai al link visitato successivo
+nessun link visitato successivo"
+vai al link visitato precedente
+nessun link visitato precedente
+Link visitati
+vai al link non visitato successivo
+nessun link non visitato successivo
+vai al link non visitato precedente
+nessun link non visitato precedente
+link non visitati
+vai al campo del form successivo
+nessun campo del form successivo
+vai al campo del form precedente
+nessun campo del form precedente
+campi del form
+vai all'elenco successivo
+nessun elenco successivo
+vai all'elenco precedente
+nessun elenco precedente
+elenchi
+vai all'elemento di elenco successivo
+nessun elemento di elenco successivo
+vai all'elemento di elenco precedente
+nessun elemento di elenco precedente
+elementi elenco
+vai al pulsante successivo
+nessun pulsante successivo
+vai al pulsante precedente
+nessun pulsante precedente
+pulsanti
+campi di testo
+vai al frame successivo
+nessun frame successivo
+vai al frame precedente
+nessun frame precedente
+vai al separatore successivo
+nessun separatore successivo
+vai al separatore precedente
+nessun separatore precedente
+separatori
+vai al pulsante radio successivo
+nessun pulsante radio successivo
+vai al pulsante radio precedente
+nessun pulsante radio precedente
+pulsanti radio
+vai alla casella combinata successiva
+nessuna casella combinata successiva
+vai alla casella combinata precedente
+nessuna casella combinata precedente
+caselle combinate
+vai alla casella di controllo successiva
+nessuna Casella di controllo successiva
+vai alla casella di controllo precedente
+nessuna casella di controllo precedente
+caselle di controllo
+vai al grafico successivo
+nessun grafico successivo
+vai al grafico precedente
+nessun grafico precedente
+grafici
+vai al blocco tra virgolette successivo
+nessun blocco tra virgolette successivo
+vai al blocco tra virgolette precedente
+nessun blocco tra virgolette precedente
+blocchi tra virgolette
+vai al testo senza link successivo
+nessun testo senza link successivo
+vai al testo senza link precedente
+nessun testo senza link precedente
+blocchi senza link
+vai al punto di riferimento successivo
+nessun punto di riferimento successivo
+vai al punto di riferimento precedente
+nessun punto di riferimento precedente
+punti di riferimento
+vai all'oggetto successivo
+nessun oggetto successivo
+vai all'oggetto precedente
+nessun oggetto precedente
+oggetti
+vai alla nota successiva
+nessuna nota successiva
+vai alla nota precedente
+nessuna nota precedente
+Annotazioni
+vai all'errore successivo
+nessun errore successivo
+vai all'errore precedente
+nessun errore precedente
+errori
+Vai al cursore d'avanzamento successivo
+nessun cursore d'avanzamento successivo
+Vai al cursore d'avanzamento precedente
+nessun cursore d'avanzamento precedente
+cursori d'avanzamento
+Vai all'elemento cliccabile successivo
+Nessun elemento cliccabile successivo
+Vai all'elemento cliccabile precedente
+Nessun elemento cliccabile precedente
+Elementi cliccabili
+vai all'articolo successivo
+nessun articolo successivo
+vai all'articolo precedente
+nessun articolo precedente
+articoli
+vai al gruppo successivo
+nessun gruppo successivo
+vai al gruppo precedente
+nessun gruppo precedente
+gruppi
+vai alla scheda successiva
+nessuna scheda successiva
+vai alla scheda precedente
+nessuna scheda precedente
+passa alla figura successiva
+nessuna figura successiva
+vai alla figura precedente
+nessuna figura precedente
+figure
+vai alla voce di menu successiva
+nessuna voce di menu successiva
+vai alla voce di menu precedente
+nessuna voce di menu precedente
+elementi di menu
+vai all'interruttore successivo
+nessun interruttore successivo
+vai all'interruttore precedente
+nessun interruttore precedente
+interruttori
+vai alla barra di avanzamento successiva
+nessuna barra di avanzamento successiva
+vai alla barra di avanzamento precedente
+nessuna barra di avanzamento precedente
+barre di avanzamento
+vai alla prossima formula matematica
+nessuna formula matematica successiva
+vai alla formula matematica precedente
+nessuna formula matematica precedente
+formule matematiche
+vai al prossimo paragrafo di testo
+nessun paragrafo di testo successivo
+vai al paragrafo di testo precedente
+nessun paragrafo di testo precedente
+paragrafi di testo
+paragrafi verticali
+stesso stile
+stile diverso
+vai al riferimento successivo
+nessun riferimento successivo
+vai al riferimento precedente
+nessun riferimento precedente
+riferimenti
+Elenco elementi
+Attiva
+Nessuna descrizione
+Non in un elenco, frame o tabella
+Alla fine
+Modalità Selezione app nativa abilitata
+Nessuna selezione
+Revisione del testo
+Navigazione oggetti
+Cursore di sistema
+Mouse
+Voce
+Configurazione
+Profili di configurazione
+Braille
+Visione
+Ingranditore
+Touch screen
+Focus di sistema
+Stato sistema
+Input
+Formattazione documento
+Accesso Remoto
+Navigazione matematica
+Nessuna impostazione
+Attenuazione audio non supportata
+aiuto Immissione disattivato
+Modalità Riposo disattivata
+Modalità riposo attivata
+Click sinistro
+Click destro
+leggi i tasti di comando disattivato
+leggi i tasti di comando attivato
+lettura nome carattere disattivata
+lettura nome carattere attivata
+lettura dimensione carattere disattivata
+lettura dimensione carattere attivata
+Annuncia attributi carattere
+lettura apici e pedici attivata
+lettura apici e pedici disattivata
+leggi  revisioni disattivato
+leggi Revisioni Attivato
+leggi testo enfatizzato disattivato
+leggi testo enfatizzato attivato
+annuncio evidenziazione attivato
+annuncio evidenziazione disattivato
+Attiva o disattiva la lettura dei colori
+leggi Colori disattivato
+leggi colori Attivato
+leggi Allineamento Disattivato
+leggi Allineamento Attivato
+leggi stile disattivato
+leggi stile attivato
+Mostra errori in braille attivo
+Mostra errori in braille disattivo
+Scorrimento automatico attivato
+Scorrimento automatico disattivato
+leggi Pagine Disattivato
+leggi Pagine Attivato
+leggi numeri di riga disattivato
+leggi numeri di riga attivato
+leggi rientri paragrafo disattivato
+leggi rientri paragrafo attivato
+leggi spaziatura righe disattivo
+leggi spaziatura righe attivo
+leggi tabelle disattivato
+leggi tabelle attivato
+leggi coordinate cella tabella attivato
+Attiva o disattiva la lettura dei link
+leggi link disattivato
+leggi link attivato
+Leggi tipo di link attivato
+Leggi tipo di link disattivato
+lettura grafici disattiva
+lettura grafici attiva
+leggi Commenti Disattivato
+leggi Commenti attivato
+leggi Elenchi Disattivato
+leggi Elenchi attivato
+leggi intestazioni disattivato
+leggi intestazioni attivato
+annuncio gruppi disattivato
+annuncio gruppi attivato
+leggi blocchi tra virgolette disattivato
+leggi blocchi tra virgolette attivato
+lettura articoli disattivata
+lettura articoli attivata
+Attiva o disattiva la lettura dei frame
+leggi Frame Disattivato
+leggi Frame Attivato
+lettura clickable disattivata
+lettura clickable attivata
+annuncia figure e didascalie disattivato
+annuncia figure e didascalie attivato
+Disattivazione cambio automatico lingua
+L'oggetto non ha posizione
+Attiva o disattiva la modalità semplice
+Modalità semplice disattiva
+Modalità semplice attiva
+Non ci sono oggetti per il navigatore
+Nessuna informazione sulla posizione
+Vai al focus
+Nessun focus
+Sposta il focus
+Nessun cursore
+Nessun oggetto esterno
+Ultimo
+Primo
+Nessun oggetto interno
+Nessuna azione
+All'inizio
+Spostamento per pagine non supportato
+Sinistra
+Destra
+Nessuna sostituzione di simboli
+Mostra il menu' di NVDA
+Nessuna informazione di formattazione
+Formattazione
+Nessun dettaglio aggiuntivo
+Nessuna barra di stato trovata
+Nessun tasto di scelta rapida
+Tracciamento del mouse disattivato
+Tracciamento del mouse attivato
+Coordinate audio del mouse attive
+Coordinate audio del mouse disattive
+Nessun titolo
+Nessuna nuova voce di log da copiare
+Frammento di log copiato negli appunti
+Impossibile copiare
+Emetti un beep per le barre di progresso
+Mostra le impostazioni generali di NVDA
+Mostra le impostazioni voce di NVDA
+Mostra le impostazioni braille di NVDA
+Mostra le impostazioni audio di NVDA
+Mostra le impostazioni visione di NVDA
+Mostra le impostazioni tastiera di NVDA
+Mostra le impostazioni mouse di NVDA
+Mostra le impostazioni di accesso remoto
+Mostra le impostazioni avanzate di NVDA
+profilo di configurazione normale attivo
+Salva la configurazione corrente di NVDA
+visualizzatore sintesi vocale Attivato
+Visualizzatore braille disattivato
+Visualizzatore braille attivato
+Attiva/disattiva la modalità braille
+Attiva o disattiva il cursore braille
+Cursore braille disattivo
+Cursore braille attivo
+Il cursore braille è disattivato
+Nessun testo negli appunti
+Marcatore del punto di i inizio
+Nessun testo da copiare
+Scorre all'indietro il display braille
+Scorre in avanti il display braille
+Selezione non supportata da qui
+Scrittura tramite tastiera braille
+Elabora il braille inserito
+Plugin ricaricati
+Attiva o disattiva il supporto al tocco
+Supporto al tocco non supportato
+Supporto al tocco abilitato
+Supporto al tocco disabilitato
+OCR Windows non disponibile
+Aggiornamento automatico attivato
+Aggiornamento automatico disattivato
+lettura emoji disattivata
+lettura Emoji attivata
+Tenda schermo non disponibile
+Tenda schermo disattiva
+Tenda schermo attiva
+Attiva o disattiva L'INGRANDITORE
+Aumenta il livello di ingrandimento
+Diminuisci il livello di ingrandimento
+Passa da un filtro colore all'altro
+Passa tra le modalità di inseguimento
+Passa tra le opzioni bilanciamento audio
+Lingua sconosciuta
+Lingua alla posizione del cursore
+Non connesso
+Si collega a un computer remoto
+Già connesso
+Attiva o disattiva connessione remota
+Ultima informazione annunciata
+Niente da copiare
+il
+la
+e
+in
+a
+del
+un
+si
+della
+i
+per
+le
+una
+sono
+da
+con
+fu
+che
+non
+anche
+al
+ha
+nel
+alla
+nella
+dei
+come
+dalla
+due
+più
+gli
+film
+era
+sua
+delle
+suo
+questo
+stato
+viene
+lo
+parte
+dopo
+dal
+ad
+questa
+anni
+ed
+prodotto
+ma
+essere
+tra
+venne
+prima
+inoltre
+tre
+o
+città
+degli
+nei
+molto
+uno
+loro
+stata
+furono
+ai
+poi
+durante
+nelle
+sul
+solo
+hanno
+suoi
+seguito
+company
+erano
+serie
+stesso
+altri
+può
+stati
+sulla
+questi
+alcuni
+secondo
+quindi
+ancora
+tutti
+chiesa
+alle
+negli
+quattro
+ogni
+tuttavia
+stagione
+però
+così
+guerra
+vi
+seconda
+sue
+the
+san
+successivamente
+sia
+oggi
+invece
+fa
+dai
+tempo
+anno
+titolo
+alcune
+specie
+sempre
+storia
+vita
+italia
+sede
+principale
+dove
+famiglia
+molti
+periodo
+cui
+queste
+volta
+altre
+dello
+diversi
+tutto
+of
+vengono
+quella
+squadra
+nazionale
+attualmente
+finale
+diverse
+tale
+aveva
+possono
+presso
+se
+comune
+tutte
+spesso
+ne
+de
+quando
+carriera
+ebbe
+nello
+senza
+centro
+padre
+casa
+campionato
+provincia
+poco
+quello
+figli
+lui
+state
+divenne
+presente
+successo
+turno
+qui
+ci
+capoluogo
+presenta
+morte
+opere
+mai
+posto
+presenti
+dalle
+sotto
+mondo
+contro
+volte
+roma
+tratta
+lungo
+figlio
+mentre
+numerosi
+regista
+ciò
+cinque
+stazione
+primi
+mondiale
+via
+all'interno
+vennero
+fino
+italiano
+paese
+termine
+l'anno
+molte
+nord
+egli
+allora
+infatti
+corso
+diritto
+oltre
+comunque
+territorio
+verso
+vincitori
+insieme
+agli
+brano
+canzone
+attività
+proprio
+società
+comuni
+gioco
+grandi
+versione
+nuova
+modo
+sei
+sud
+stessa
+corpo
+genere
+quasi
+studi
+giorno
+lavoro
+caso
+sulle
+sistema
+generale
+produzione
+numerose
+vive
+ben
+particolare
+fatto
+base
+soprattutto
+singolo
+squadre
+new
+persone
+situato
+entrambi
+america
+presidente
+fra
+vari
+fratello
+ruolo
+zona
+maggiore
+francese
+manufacturing
+madre
+uniti
+giovane
+contea
+colore
+scuola
+disco
+album
+membro
+allo
+varie
+campo
+morì
+prime
+riportato
+italiana
+gran
+punto
+importante
+causa
+linea
+subito
+considerato
+servizio
+già
+lei
+numero
+centrale
+sepolto
+quel
+fiume
+maggior
+struttura
+dagli
+ufficiale
+santa
+infine
+l'album
+club
+vinto
+museo
+fece
+terzo
+francia
+moglie
+possibile
+altro
+principali
+maria
+vittoria
+principalmente
+inglese
+calcio
+seguente
+sito
+dell'ultimo
+re
+palazzo
+gara
+nonostante
+militare
+tabellone
+avuto
+momento
+aver
+utilizzato
+girato
+luogo
+torneo
+donna
+porta
+parti
+giorni
+piano
+testi
+posizione
+ora
+trovano
+inizia
+band
+importanti
+battaglia
+progetto
+piccoli
+cimitero
+essa
+castello
+deve
+esistono
+esso
+john
+probabilmente
+tutta
+pubblicato
+terra
+bianco
+sarà
+studio
+considerata
+figlia
+libro
+milano
+partito
+york
+regno
+sui
+qualche
+rimase
+meno
+diocesi
+fase
+terza
+opera
+comprende
+entrati
+pochi
+otto
+perché
+presenza
+teatro
+pellicola
+brani
+giovanni
+governo
+quanto
+completamente
+origine
+quale
+c'è
+prende
+ultimi
+lavori
+mesi
+sette
+noto
+comunità
+rimane
+va
+rappresenta
+pubblico
+l'edificio
+circa
+capo
+attraverso
+vitagraph
+inizialmente
+fare
+col
+costruzione
+grazie
+classifica
+iniziò
+politica
+presto
+coppia
+strada
+esempio
+matrimonio
+piccola
+generalmente
+formazione
+metà
+breve
+programma
+parigi
+successivi
+sarebbe
+propria
+musiche
+credit
+scritto
+contiene
+testa
+avere
+ritorno
+facciata
+rispetto
+paesi
+premio
+canzoni
+punti
+decide
+indicato
+essi
+tali
+prese
+locale
+forte
+entrambe
+tracce
+ragazza
+riesce
+capitale
+lato
+giocatore
+germania
+consiglio
+musicale
+internazionale
+cantante
+critica
+divisione
+membri
+parco
+piuttosto
+quelle
+essanay
+quest'ultimo
+direttore
+località
+nominato
+particolarmente
+pianta
+statunitense
+diventa
+europa
+l'opera
+coppa
+est
+protagonista
+competizione
+sembra
+rosso
+chiamato
+prevalentemente
+occidentale
+personaggio
+ospita
+né
+superiore
+usato
+grado
+composto
+orientale
+londra
+tardi
+studiò
+dimensioni
+colori
+ricevuto
+romanzo
+personaggi
+originale
+fuori
+libri
+piccole
+passato
+sposato
+repubblica
+all'università
+dedicato
+un'altra
+torre
+appare
+dunque
+unica
+cattedrale
+tour
+occhi
+diretto
+sviluppo
+copie
+vicino
+francesco
+comunale
+appartiene
+partite
+lunga
+corte
+risultati
+fratelli
+gare
+nero
+uomini
+storico
+quali
+li
+vescovo
+medaglia
+data
+distretto
+dieci
+lago
+quelli
+prodotti
+deriva
+problemi
+alto
+dell
+casi
+ovest
+successiva
+simile
+fosse
+interamente
+piazza
+movimento
+l'attività
+nuovamente
+frattempo
+locali
+marito
+tramite
+valle
+popolazione
+regionale
+l'unica
+esiste
+villa
+donne
+complesso
+risultato
+l'ultimo
+carlo
+cosa
+modello
+processo
+cinema
+nazionali
+ottenne
+collegio
+sola
+gioca
+d'oro
+versioni
+l'unico
+popolare
+titoli
+avevano
+david
+semplice
+eventi
+veniva
+conoscono
+sopra
+caratteristiche
+partecipò
+california
+chi
+scena
+spagna
+legge
+tedesco
+dedicata
+sorella
+mese
+mare
+direttamente
+verde
+avrebbe
+giuseppe
+nacque
+vista
+segue
+sposò
+lavorò
+utilizzata
+sta
+dallo
+fanno
+torna
+perduta
+realtà
+laterali
+corporation
+situazione
+edizione
+conosciuto
+napoli
+cappella
+origini
+coda
+l'uomo
+tornò
+far
+giovani
+antonio
+vince
+uomo
+selig
+passò
+blu
+autore
+esistenti
+compagnia
+realizzato
+animali
+arriva
+resto
+hepworth
+navata
+giallo
+unico
+episodi
+luce
+nutre
+resti
+risulta
+dato
+polyscope
+significa
+dati
+rivista
+partecipato
+riprese
+maggiori
+zone
+riuscì
+vinse
+binari
+polizia
+l'ultima
+presumibilmente
+direzione
+giochi
+avviene
+superficie
+italiani
+sesto
+lì
+indicati
+lavora
+isole
+massima
+quarto
+mostra
+tuttora
+femminile
+nessuna
+monte
+ebbero
+marocco
+funzione
+scrisse
+relazione
+nuovi
+venezia
+svolge
+migliori
+notte
+parla
+edison
+stagioni
+croce
+tempi
+dell'album
+giocato
+chiamata
+l'interno
+college
+passa
+and
+carica
+milita
+quartiere
+alcun
+note
+minore
+possiede
+bambino
+nuove
+preso
+metropolitana
+fronte
+reale
+notevole
+tecnica
+pietro
+nomi
+paolo
+mano
+nave
+meridionale
+talvolta
+all
+giappone
+ultime
+santo
+settore
+partecipa
+l'università
+bianca
+national
+categoria
+lingue
+pietra
+bambini
+edifici
+basso
+effetti
+naturale
+edizioni
+lavorato
+ottiene
+mercato
+miglior
+piedi
+artisti
+mezzo
+viaggio
+doppio
+genitori
+festival
+solitamente
+quest'ultima
+george
+diretta
+scene
+composta
+unità
+secolo
+tradizione
+torino
+aree
+contratto
+firenze
+vede
+situata
+lista
+portato
+forze
+intanto
+partita
+ottenuto
+controllo
+decise
+antica
+conosce
+costa
+foglie
+ormai
+romano
+insetti
+nove
+condizioni
+fonti
+potere
+dio
+villaggio
+letteratura
+appena
+sorge
+continuò
+cultura
+allenatore
+forme
+pertanto
+scelta
+ucciso
+porto
+tema
+soltanto
+classe
+esemplari
+trovare
+romana
+comitato
+james
+forza
+alta
+fin
+zampe
+league
+bros
+uso
+paul
+lascia
+distribuito
+motivo
+western
+all'epoca
+nessun
+buona
+differenti
+bruno
+legno
+inferiore
+pubblica
+posteriore
+campione
+detto
+trasferì
+verrà
+civile
+amico
+nasce
+girone
+media
+camera
+simili
+acqua
+natura
+giocatori
+riferimento
+los
+piani
+età
+motore
+esclusivamente
+livelli
+lavorare
+ex
+d'italia
+presentano
+ragazzo
+rock
+dotato
+amici
+tratto
+conservato
+venivano
+chiese
+scuole
+servizi
+seguenti
+partecipazione
+biblioteca
+cambio
+university
+problema
+forse
+elezioni
+sociale
+scritti
+bene
+poche
+femmine
+abbastanza
+visto
+alcuna
+eccetto
+campionati
+sala
+acque
+federazione
+settentrionale
+fiori
+dell'anno
+relativamente
+nulla
+resta
+potrebbe
+maglia
+sa
+l'area
+scrittore
+materiale
+eletto
+william
+assieme
+tipi
+dell'area
+sociali
+ordine
+stadio
+musicali
+arti
+pictures
+rosa
+ricevette
+percorso
+epoca
+d'arte
+valore
+meglio
+nato
+radio
+confine
+ponte
+vero
+school
+robert
+pittore
+collaborazione
+promozione
+angeles
+essendo
+cittadina
+capitano
+comando
+scopre
+l'isola
+lega
+stessi
+qualità
+episodio
+quarta
+dotata
+politico
+chiaro
+spagnolo
+giocare
+entrò
+piante
+famoso
+vecchio
+diffusa
+immediatamente
+dell'isola
+city
+linee
+warner
+interesse
+abitanti
+lasciò
+mario
+costruito
+svizzera
+dietro
+sport
+rapporto
+quinto
+luigi
+università
+fuoco
+ministro
+secoli
+settimana
+leggermente
+gironi
+francesi
+persona
+diventare
+buon
+tecnico
+difficile
+comincia
+marco
+internazionali
+utilizzati
+saint
+pratica
+campagna
+scopo
+frazione
+nascita
+precedenti
+militari
+cattolica
+maschi
+dedicò
+esse
+principe
+me
+maestro
+usata
+muore
+filosofia
+commerciale
+sé
+memoria
+bologna
+campanile
+fondo
+semi
+match
+rapporti
+michael
+difficoltà
+caratteristica
+compare
+classificate
+poteva
+conosciuta
+ottenere
+marina
+natale
+treni
+l'uso
+conseguenza
+sale
+concerti
+armi
+totale
+senso
+teoria
+personale
+partire
+inghilterra
+interpretato
+libano
+trasmissione
+difesa
+edificio
+parole
+morto
+noti
+professore
+commissione
+modalità
+russia
+pilota
+doveva
+giro
+massimo
+monastero
+bianchi
+composti
+attore
+posta
+certo
+vuole
+disponibili
+vivono
+costituito
+team
+giapponese
+aperto
+grigio
+venti
+canada
+fondazione
+diventò
+storici
+studiato
+composizione
+terreno
+televisione
+foreste
+modelli
+montagna
+cina
+regina
+laurea
+tedesca
+privata
+mi
+lubin
+conflitto
+intitolato
+migliore
+divisa
+show
+regioni
+clima
+solito
+pinna
+strutture
+troppo
+premi
+diede
+mar
+pressi
+antico
+missione
+ottanta
+orecchie
+bassa
+pubblicazione
+dodici
+tornare
+lasciato
+madonna
+navi
+prova
+lati
+cinese
+viaggiatori
+incontra
+successive
+almeno
+simbolo
+conte
+incontri
+videoclip
+dipartimento
+case
+costituita
+berlino
+trofeo
+affreschi
+ali
+unito
+seguire
+importanza
+distribuzione
+collezione
+onore
+solamente
+sistemi
+devono
+posti
+pace
+minori
+differenza
+l'attuale
+intorno
+malattia
+all'età
+ritiro
+medico
+thomas
+attuale
+significato
+originariamente
+brasile
+finalmente
+park
+pinne
+comprendeva
+settanta
+vescovi
+possibilità
+superiori
+nera
+motivi
+parola
+autori
+porte
+italiane
+dell'ordine
+omonima
+truppe
+andò
+resistenza
+scienze
+notizie
+canale
+ufficiali
+scritta
+andare
+culto
+andata
+diffuso
+basilica
+costituisce
+sonora
+contemporaneamente
+sconfitta
+occasione
+soggetto
+ragazzi
+singoli
+necessario
+dice
+capacità
+record
+antichi
+diventato
+permette
+maschile
+caccia
+richiesta
+raggiungere
+sole
+parlamento
+nestor
+entra
+produttore
+tranne
+composte
+greco
+rimangono
+annualmente
+termina
+cominciò
+pur
+raggiunge
+accanto
+ruoli
+settimane
+abitato
+copertina
+progetti
+estremamente
+occupa
+portò
+dipinto
+tempio
+stemma
+ore
+maggio
+libero
+cuore
+sessanta
+set
+fonte
+australia
+storie
+manifestazione
+l'altro
+dà
+costruita
+santi
+davanti
+conserva
+velocità
+classico
+televisiva
+lettere
+svolsero
+raggiunto
+tornato
+celebre
+charles
+rimasto
+funzioni
+varietà
+regia
+tanto
+faceva
+scritte
+pubblicati
+richard
+festa
+propri
+ricorda
+popolo
+messico
+giorgio
+ho
+dell'epoca
+scuro
+ambiente
+spettacolo
+sera
+sostituito
+realizzata
+titolare
+records
+vivere
+rapidamente
+novanta
+prodotta
+romanzi
+alberi
+interni
+serve
+nipote
+tom
+cura
+muso
+tradizionale
+ulteriori
+po
+cinquanta
+vera
+pesci
+teatrale
+d'acqua
+medioevo
+genova
+tomba
+patria
+conservata
+giocò
+iniziato
+dell'università
+futuro
+vettura
+mura
+maniera
+conclude
+volo
+riviste
+stella
+dipinti
+man
+l'origine
+sicurezza
+portale
+sicilia
+antiche
+amministrativamente
+uccelli
+campi
+scala
+fortemente
+jack
+cose
+bronzo
+colonne
+traccia
+russo
+protagonisti
+moderna
+fuggire
+dovuto
+peter
+europeo
+teste
+all'estero
+frequentò
+parrocchia
+definitivamente
+esperienza
+alessandro
+figlie
+chiede
+andrea
+anna
+perciò
+europei
+fabbricato
+fisica
+vincitore
+punta
+soldati
+inglesi
+corsa
+vivo
+componenti
+cognome
+anteriore
+dell'edificio
+recensioni
+aspetto
+world
+raramente
+lunghe
+fatti
+live
+attorno
+affidata
+europea
+you
+particolari
+tedeschi
+lavorazione
+giovanili
+rossa
+giocava
+fianco
+strade
+statua
+definito
+durata
+trasmessa
+realizzazione
+tecniche
+critiche
+l'intera
+pittura
+area
+division
+originali
+prove
+qualsiasi
+io
+diritti
+corsi
+peli
+libertà
+culturale
+visse
+amore
+dovette
+pubblicazioni
+pubblicata
+corona
+numeri
+giornalista
+settembre
+commercio
+ricerche
+dell'opera
+music
+segretario
+ferro
+pezzi
+misura
+sullo
+play
+danni
+metodo
+concetto
+l'ordine
+pesca
+jean
+trazione
+duca
+impiegato
+sugli
+religione
+lee
+star
+sull'isola
+pure
+temperatura
+maggioranza
+quarti
+trattato
+dopoguerra
+corto
+comandante
+animale
+monumento
+costretto
+famiglie
+super
+fasi
+insegnante
+sconfitto
+giardino
+fenomeno
+uova
+rossi
+proprie
+saranno
+chiude
+disegno
+convento
+storica
+giugno
+pareti
+arrestato
+scontro
+mani
+facilmente
+assegnato
+vanno
+martin
+dispone
+scrivere
+marrone
+governatore
+luoghi
+dell'esercito
+ritorna
+nazione
+decisione
+conto
+lotta
+ferrovia
+off
+latino
+passaggio
+temi
+codice
+software
+collabora
+pro
+varia
+borgo
+poiché
+trattamento
+radici
+politiche
+d'argento
+regionali
+romani
+registrato
+riserva
+industriale
+disputato
+britannico
+finisce
+distanza
+vienna
+confronti
+riguarda
+americano
+adulti
+fermata
+vide
+seguì
+organizzato
+gestione
+biograph
+gesù
+bassi
+rimasero
+l'italia
+americana
+trasferisce
+medicina
+completa
+tanzania
+l'esercito
+legislature
+rivoluzione
+perde
+riceve
+poeta
+compositore
+quantità
+regolare
+include
+ferroviaria
+concerto
+mondiali
+smith
+mary
+offre
+franco
+retta
+fox
+foresta
+responsabile
+trovato
+quell'anno
+dell'accademia
+recentemente
+speciale
+passo
+vedere
+monaco
+ricca
+trovava
+sangue
+racconti
+servita
+williams
+sepolta
+turismo
+cover
+navate
+coro
+vincere
+contrario
+to
+ferito
+fondatore
+canto
+ambienti
+don
+passione
+l'impianto
+sin
+centri
+standard
+montana
+strumento
+contatto
+creato
+consiste
+ritirò
+sviluppato
+co
+ufficialmente
+scelto
+vecchia
+chitarra
+classica
+spagnola
+semifinali
+enrico
+raggiunse
+dell'unione
+interna
+west
+partenza
+soggetti
+finestre
+incontro
+ciclo
+crisi
+intitolata
+programmi
+rilievo
+nell'area
+tiene
+liceo
+ricco
+poesia
+quattordici
+love
+esempi
+rende
+royal
+subì
+perse
+presentato
+lunghi
+studenti
+utilizzate
+bye
+niles
+tratti
+felice
+imperiale
+collaborato
+zio
+teologia
+presenze
+frutti
+trenta
+cratere
+henry
+professionista
+racconto
+leader
+sebbene
+palermo
+arte
+notizia
+macchina
+art
+quinta
+federico
+conquistato
+argentina
+prestito
+indipendente
+frutto
+lunghezza
+polonia
+ospedale
+successi
+dell'impero
+mediterraneo
+usa
+candidati
+sponsor
+l'intero
+luglio
+conquista
+forti
+concorso
+giornale
+soluzione
+denti
+portano
+ministero
+speciali
+professione
+conoscenza
+alberto
+frank
+on
+creare
+famosa
+fondamentale
+partecipanti
+diffusione
+van
+reti
+scoperta
+corrente
+padova
+santuario
+pianoforte
+creazione
+africa
+usati
+football
+latina
+indica
+massa
+colpo
+hall
+relative
+bianche
+scrittura
+oppure
+competizioni
+decorazioni
+papa
+rivela
+greca
+materiali
+capitolo
+diverso
+libera
+sportivo
+tentativo
+precedenza
+operazioni
+legato
+mosca
+chicago
+prendere
+caratterizzato
+cast
+apre
+l'accesso
+attori
+proposta
+rivolta
+dare
+termini
+siano
+sposata
+modifiche
+neri
+bella
+binario
+parrocchiale
+copertura
+atleti
+carcere
+produce
+evento
+ispirato
+disputa
+accolto
+culturali
+denominazione
+lorenzo
+washington
+novembre
+arrivò
+mandato
+michele
+riguardo
+banda
+rappresentato
+inedita
+eliminazione
+cristo
+sorelle
+normalmente
+lasciare
+autorità
+cittadino
+vicina
+supporto
+l'inizio
+dolce
+tetto
+potevano
+nemici
+test
+poesie
+pezzo
+tipico
+naturali
+stelle
+cavallo
+risale
+aperta
+poter
+entrare
+sarebbero
+consigliere
+cardinale
+combattimento
+ottobre
+facoltà
+trasporto
+lettera
+passeggeri
+promosso
+pubblicò
+roberto
+messo
+questione
+omonimo
+medievale
+joe
+recenti
+portare
+svolse
+detta
+rettangolare
+artistico
+artistica
+mostre
+sposa
+posizioni
+jazz
+commedia
+residenza
+cresce
+pieno
+l'aspetto
+ciascun
+passare
+provenienti
+seminario
+politici
+recente
+utilizza
+occasioni
+calciatore
+dominio
+abbia
+primavera
+soli
+stefano
+medaglie
+qualcosa
+circoscrizioni
+motori
+guardia
+pianeta
+vicenda
+sfondo
+televisive
+parentesi
+aprile
+l'autore
+spirito
+esce
+cesare
+debutto
+fatta
+chiuso
+fuga
+stanza
+st
+britannica
+partecipare
+dott
+abbandonato
+l'evento
+l'attrice
+rifugio
+l'ingresso
+formula
+videogioco
+certa
+ipotesi
+steve
+dorsale
+colorazione
+cinematografica
+completo
+economica
+marchio
+classificata
+vegetazione
+varianti
+l'azienda
+iniziale
+nazioni
+pelle
+largo
+frequentato
+organizzati
+pop
+cappelle
+giustizia
+bandiera
+internet
+anderson
+messa
+black
+sviluppa
+color
+realizzati
+cerimonia
+kalem
+bob
+visibili
+vittime
+trovò
+post
+sceneggiatura
+ampio
+ambito
+studiosi
+divise
+luna
+azioni
+semplicemente
+semplici
+condannato
+prevede
+semifinale
+giacomo
+piloti
+diversa
+puntata
+musicisti
+relazioni
+ricoperto
+spettacoli
+totalmente
+restauro
+american
+ovviamente
+gravi
+agosto
+ciascuna
+finali
+attrice
+fama
+mark
+cresciuto
+teatrali
+jones
+habitat
+date
+disposizione
+computer
+racconta
+compreso
+segno
+galleria
+commerciali
+scrive
+vinta
+morti
+comunemente
+monumentale
+caratterizzata
+filippo
+vol
+stazioni
+caudale
+stava
+umani
+salute
+dichiarato
+considerati
+verità
+uccide
+chiara
+for
+danno
+val
+scott
+danza
+adespota
+evitare
+americani
+cioè
+chiuse
+assai
+merci
+statistiche
+svezia
+volumi
+utilizzare
+sessuale
+mia
+estate
+esterno
+diviso
+catena
+vetta
+nell'ambito
+tribù
+dire
+destro
+giovanile
+vincitrici
+facendo
+avvocato
+caduta
+organizzata
+popolari
+mette
+dorso
+tipica
+cittadini
+realizzate
+pesce
+novecento
+posteriori
+potenza
+ultima
+collega
+chiave
+notevoli
+descritto
+luca
+divennero
+studiare
+privo
+parzialmente
+sindaco
+noi
+l'attore
+occasionalmente
+linguaggio
+l'acqua
+monti
+crescita
+effetto
+ampiamente
+studia
+insegnò
+tony
+gas
+mike
+sinistro
+stesse
+firma
+uccidere
+motion
+cupola
+madrid
+ragione
+quotidiano
+fortuna
+solista
+scoperto
+architettura
+toscana
+bretagna
+femmina
+energia
+interne
+l'idea
+fiumi
+musicista
+notevolmente
+peso
+decorato
+nata
+banca
+atto
+prigione
+avvenne
+aggiuntive
+l'altare
+incidente
+letto
+cibo
+sovietica
+foto
+bambina
+belle
+provinciale
+carta
+inferiori
+russa
+disegni
+cristiana
+gol
+ordini
+amicizia
+alte
+trasferito
+pista
+des
+sigla
+stretto
+cane
+joseph
+ebrei
+regolarmente
+contemporanea
+rimasta
+sardegna
+secondarie
+high
+decidono
+verdi
+louis
+chris
+marmo
+inc
+precedentemente
+male
+monete
+principio
+eliminato
+comportamento
+sportiva
+et
+cavaliere
+risposta
+web
+undici
+deciso
+azione
+fascia
+bocca
+tradotto
+originario
+protezione
+differenze
+normale
+nobile
+dischi
+dura
+iniziarono
+un'unica
+missioni
+belgio
+vittorie
+suonare
+regime
+giornata
+ritrovati
+visita
+religioso
+favore
+laterale
+prestazioni
+spedizione
+allungato
+dicembre
+museum
+fossili
+contenuto
+seguono
+pari
+variante
+dedica
+coste
+colonia
+isola
+leggenda
+economico
+l'amore
+productions
+concluse
+max
+positive
+suolo
+diviene
+conservati
+montagne
+basa
+statue
+registrazione
+cambia
+grecia
+vicende
+basata
+l'incarico
+l'unità
+pubblici
+categorie
+reazione
+compito
+mediante
+boschi
+terreni
+terre
+risiede
+fondò
+frequenta
+sconosciuta
+uffici
+chiama
+estende
+frequenti
+daniel
+decorazione
+comunicazione
+brevi
+minuti
+cucina
+lontano
+oro
+cielo
+basato
+scientifico
+facile
+svolto
+ghiaccio
+traffico
+tipicamente
+mio
+india
+parete
+veloce
+decenni
+hollywood
+fede
+risalgono
+barocco
+legata
+perso
+docente
+praticamente
+componente
+digitale
+territori
+artista
+giunge
+diffuse
+ragazze
+dieta
+dell'arte
+award
+succedette
+proprietario
+signore
+maschio
+televisivo
+potente
+nemico
+religiosa
+aereo
+medici
+conta
+cima
+verona
+convocato
+francisco
+el
+chimica
+settimo
+poteri
+saggi
+inviato
+sezioni
+auto
+conobbe
+regole
+portata
+settecento
+collaborò
+quindici
+guerre
+attacco
+movimenti
+torri
+riconosciuto
+texas
+confermato
+solido
+jim
+segreto
+circuito
+esterna
+assunse
+costruire
+rappresentano
+cortile
+nomina
+johnson
+rifiutò
+c'era
+assistente
+coppie
+giudice
+laureato
+privato
+definita
+brown
+beni
+nere
+compagno
+penisola
+trattava
+davis
+produzioni
+dinastia
+occupò
+salvare
+ulteriormente
+marciapiedi
+formano
+circolare
+critico
+doppia
+personalità
+carte
+periodi
+specialmente
+mancanza
+lezioni
+conservate
+sino
+marzo
+condizione
+vice
+rientra
+chiusura
+famosi
+dell'associazione
+vicinanze
+attacchi
+suona
+previsto
+umana
+purtroppo
+alpi
+anch'egli
+trascorse
+tal
+von
+conti
+chiusa
+riprende
+catturato
+assume
+treno
+ruote
+durò
+josé
+picture
+affrontare
+vincitrice
+gravemente
+grave
+maggiormente
+prosegue
+costituzione
+flotta
+recitazione
+democratico
+riforma
+province
+battista
+farmaco
+insegna
+red
+appaiono
+house
+tornei
+florida
+angelo
+critici
+ritratti
+riportati
+fecero
+scozia
+trama
+segni
+giurisprudenza
+vincenzo
+domenica
+tredici
+manifestazioni
+bacino
+vergine
+permesso
+iniziano
+ragioni
+ritornò
+citato
+principi
+posteriormente
+principessa
+traduzione
+guglielmo
+design
+hill
+ricevono
+endemica
+denaro
+europee
+riescono
+mancano
+l'ex
+carlos
+duomo
+originaria
+siti
+contenuti
+popolazioni
+composizioni
+anteriori
+nonno
+ottenendo
+includono
+jackson
+riconoscimento
+stanno
+it
+portoghese
+aspetti
+ricordato
+fortezza
+taylor
+cambiamenti
+dolore
+costante
+l'utilizzo
+influenza
+religiosi
+tenuto
+ritratto
+sedici
+fossero
+bill
+frutta
+sovrano
+corpi
+cause
+combattere
+statunitensi
+dell'artista
+l'incontro
+ognuno
+altra
+aziende
+king
+becco
+lord
+nell'esercito
+nicola
+passano
+modi
+dipende
+trono
+chiamati
+sesta
+aerei
+young
+ritrova
+interpreta
+carrozzeria
+allievi
+addirittura
+ramo
+asia
+meccanica
+partecipano
+compagni
+svolgono
+alex
+perduto
+air
+rischio
+segna
+valor
+rai
+valori
+kim
+conosciuti
+domenico
+pallacanestro
+affari
+cristiano
+possesso
+metodi
+l'istituto
+essersi
+abbiamo
+ciascuno
+usare
+musical
+variabile
+applicazioni
+night
+tradizionalmente
+avendo
+lancio
+registrazioni
+diresse
+tradizionali
+condotto
+sottile
+abilità
+capelli
+un'importante
+online
+pubbliche
+innamora
+atti
+rappresentazione
+archi
+portogallo
+vendita
+arco
+moderno
+qualcuno
+confini
+nacquero
+unione
+allievo
+metal
+prigionieri
+dentro
+farsi
+ottimo
+passanti
+seguirono
+possedeva
+international
+riporta
+fabbrica
+generazione
+scoppio
+leone
+restano
+materia
+vacante
+dedicarsi
+crebbe
+liga

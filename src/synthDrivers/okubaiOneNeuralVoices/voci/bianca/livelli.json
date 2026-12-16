@@ -1,0 +1,14 @@
+{
+ "obiettivo_lufs": -14.0,
+ "tetto_dbfs": -1.51,
+ "metodo": "ITU-R BS.1770-4, 14 frasi di prova (tools/calibra_volume.py), velocità 1.15, dopo il limitatore del motore",
+ "voci": {
+  "bianca": {
+   "guadagno_db": 6.96,
+   "lufs_grezzo": -20.34,
+   "lufs": -14.026,
+   "picco_campione_dbfs": -1.514,
+   "equalizzatore": false
+  }
+ }
+}

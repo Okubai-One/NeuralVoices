@@ -1,0 +1,11 @@
+{
+ "formato": 1,
+ "id": "giulio",
+ "nome": "Giulio",
+ "genere": "maschile",
+ "lingua": "it_IT",
+ "modello": "it_IT-giulio-medium",
+ "banca": "giulio.bin",
+ "versione": "0.4.0",
+ "fattore_velocita": 1.11
+}

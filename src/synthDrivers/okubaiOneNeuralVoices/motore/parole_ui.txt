@@ -1,0 +1,388 @@
+# Okubai.One Neural Voices - parole dell'interfaccia preparate nel pacchetto
+# Fonti: traduzione italiana di NVDA (GPL) e frasi italiane di Common Voice (CC0).
+sconosciuto
+definizione
+pedice
+apice
+finestra
+barra del titolo
+riquadro
+dialogo
+casella di controllo
+pulsante radio
+testo
+editazione
+pulsante
+barra dei menu'
+elemento di menu'
+menu
+casella combinata
+elenco
+elemento di elenco
+grafico
+fumetto di aiuto
+suggerimento
+link
+visualizzazione ad albero
+tab
+pagina
+cursore d'avanzamento
+barra di avanzamento
+barra di scorrimento
+barra di stato
+tabella
+cella
+colonna
+riga
+frame
+barra degli strumenti
+intestazione colonna
+intestazione riga
+orologio
+separatore
+form
+intestazione
+intestazione 1
+intestazione 2
+intestazione 3
+intestazione 4
+intestazione 5
+intestazione 6
+paragrafo
+blocco tra virgolette
+intestazione tabella
+corpo della tabella
+piede della tabella
+documento
+animazione
+applicazione
+casella
+gruppo
+pagina proprietà
+canvas
+didascalia
+data modificabile
+icona
+riquadro cartelle
+oggetto
+fine nota
+pié di pagina
+nota a margine
+riquadro trasparente
+mappa immagine
+finestra di immissione
+etichetta
+nota
+pannello a più livelli
+oggetto ridondante
+pannello radice
+barra editazione
+terminale
+righello
+pannello a scorrimento
+sezione
+forma
+pannello multifunzione
+visualizzazione
+menu fluttuante
+frame testo
+interruttore
+bordo
+circonflesso
+carattere
+cursore
+diagramma
+quadrante
+elenco a discesa
+pulsante multifunzione
+pulsante di menu'
+matematica
+presa
+indicatore
+pulsante spin
+suono
+spazio vuoto
+Indirizzo ip
+icona desktop
+riquadro desktop
+iiquadro opzione
+selezione colore
+selezione file
+riempitore
+pannello
+editazione password
+selezione carattere
+nome carattere
+dimensione carattere
+grassetto
+corsivo
+sottolineato
+colore in primo piano
+colore di sfondo
+stile
+rientranza
+allineamento
+avviso
+griglia di dati
+elemento di dati
+elemento di intestazione
+sfoglia
+calendario
+video
+audio
+elemento del grafico
+cancellato
+inserito
+punto di riferimento
+articolo
+regione
+figura
+evidenziato
+occupato
+commento
+attivato
+disattivato
+non disponibile
+selezionato
+premuto
+parzialmente attivato
+parzialmente premuto
+sola lettura
+espanso
+non espanso
+invisibile
+visitato
+collegato
+sottomenu
+protetto
+richiesto
+defunct
+voce non valida
+modale
+multi linea
+a icona
+fuori Schermo
+selezionabile
+evidenziabile
+cliccabile
+modificabile
+attivabile
+trascinabile
+trascinamento
+rilascia
+ordinato
+contiene una descrizione
+fisso
+con formula
+contiene commenti
+oscurato
+ritagliato
+sporgente
+non protetta
+con nota
+apre un elenco
+interno
+multi-selezione
+non selezionato
+non premuto
+non attivato
+trascinamento eseguito
+indietro
+avanti
+aggiorna
+browser stop
+pagina di ricerca
+preferiti
+home page
+muto
+abbassa il volume
+alza il Volume
+traccia successiva
+traccia precedente
+stop
+play pausa
+email
+media Player
+backspace
+blocca Maiuscole
+ctrl
+alt
+maiusc
+tasto windows
+invio
+esc
+spazio
+pagina su
+pagina giù
+fine
+inizio
+cancella
+freccia sinistra
+freccia destra
+freccia su
+freccia giù
+tasto applicazioni
+num lock
+stampa Schermo
+scroll lock
+insert
+control sinistro
+control destro
+tasto windows sinistro
+shift sinistro
+shift destro
+alt sinistro
+alt destro
+tasto windows destro
+interruzione
+ok
+annulla
+applica
+chiudi
+salva
+salva con nome
+apri
+nuovo
+elimina
+rinomina
+copia
+incolla
+taglia
+seleziona tutto
+annulla operazione
+ripeti
+sì
+no
+successivo
+precedente
+cerca
+trova
+sostituisci
+stampa
+esci
+guida
+informazioni
+opzioni
+impostazioni
+proprietà
+file
+modifica
+visualizza
+inserisci
+formato
+strumenti
+aiuto
+cronologia
+download
+segnalibri
+schede
+nuova scheda
+chiudi scheda
+start
+menu start
+desktop
+barra delle applicazioni
+area di notifica
+cestino
+questo pc
+esplora file
+documenti
+immagini
+musica
+disco locale
+pannello di controllo
+centro notifiche
+impostazioni rapide
+wi-fi
+bluetooth
+volume
+batteria
+data e ora
+lingua
+tastiera
+schermo
+rete
+accesso rapido
+raccolta
+cartella
+nuova cartella
+file di testo
+collegamento
+nome
+data ultima modifica
+tipo
+dimensione
+elementi
+elemento
+barra degli indirizzi
+campo di ricerca
+ricerca
+risultati della ricerca
+nessun risultato
+caricamento
+caricamento in corso
+attendere
+posta in arrivo
+posta inviata
+bozze
+posta indesiderata
+rispondi
+rispondi a tutti
+inoltra
+invia
+allegato
+allega file
+destinatario
+mittente
+messaggio
+elenco puntato
+elenco numerato
+immagine
+revisioni
+riga vuota
+vuoto
+maiuscolo
+maiuscole
+fine riga
+inizio riga
+fine del documento
+inizio del documento
+deselezionato
+modalità navigazione
+modalità focus
+fuori da elenco
+fuori dalla tabella
+fuori da frame
+fuori dal gruppo
+livello
+di
+su
+notifica
+errore
+intestazione livello 1
+intestazione livello 2
+intestazione livello 3
+intestazione livello 4
+intestazione livello 5
+intestazione livello 6
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20

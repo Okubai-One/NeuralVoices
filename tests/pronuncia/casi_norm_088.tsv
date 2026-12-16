@@ -1,0 +1,64 @@
+# ingresso<TAB>regex che il testo normalizzato DEVE contenere<TAB>regex che NON deve contenere (facoltativa)
+1 km a piedi.	\bun chilòmetro\b	uno chil
+1 kg di pane.	\bun chilogrammo\b	uno chil
+1 cm.	\bun centìmetro\b	uno cent
+1 litro.	\bun litro\b	uno litro
+1 m di corda.	\bun metro\b	uno metri
+1 GB di RAM.	\bun gìga\b	uno gìga
+Dista 21 km.	ventuno chilòmetri
+Il -10% sui saldi.	meno dieci per cento
+Lo sconto del -3,5%.	meno tre virgola cinque per cento
+Fa -2,5 gradi.	meno due virgola cinque gradi
+Un aumento del +3,2%.	più tre virgola due per cento
+Il 3% degli italiani.	tre per cento
+3 mld di euro.	tre miliardi di	mld
+5 mln di abitanti.	cinque milioni di	mln
+1 mld di euro.	un miliardo di
+1 mln di persone.	un milione di
+Vedi pag. 12 e segg.	e seguenti	segg
+Vedi pag. 3 e seg.	e seguente
+Cfr. pag. 3.	confronta pàgina tre	cfr
+Ved. nota 3.	vedi nota tre
+All. 1.	allegato uno
+Il sec. XX.	sècolo ventèsimo	ìcs
+Nel sec. XIX.	sècolo diciannovèsimo
+Sigg. clienti.	signori clienti
+Dr.ssa Bianchi.	dottoressa Bianchi
+Sen. Rossi.	senatore Rossi
+On. Bianchi.	onorévole Bianchi
+Mons. Verdi.	monsignor Verdi
+Geom. Neri.	geòmetra Neri
+Rag. Rossi.	ragionier Rossi
+Il D.Lgs. 81/2008.	decreto legislativo
+Il d.l. n. 18.	decreto legge nùmero diciotto
+Il D.P.R. 445/2000.	dì pì èrre
+Trad. di Rossi.	traduzione di Rossi
+Ecc.ma Corte.	eccellentìssima Corte
+P. IVA 01234567890.	partita iva
+P.IVA 01234567890.	partita iva
+C.F. RSSMRA80A01H501U.	còdice fiscale
+Cod. fisc.	còdice fiscale
+12 €/kg.	èuro al chilo	barra
+3 €/mese.	èuro al mése	barra
+12€ al kg.	al chilo\b	al chilogrammi
+2 € al litro.	al litro
+Costo ~ 30 euro.	circa trenta	tilde
+Vai su github.com/Okubai-One.	punto com barra
+Il sito è esempio.com.	esempio punto com
+Scrivi a info@esempio.it.	info chiòcciola esempio punto
+Visita www.repubblica.it oggi.	punto repubblica punto
+Pagina 1 di 5.	Pagina uno di cinque
+Capitolo 1.	Capitolo uno
+Ho 1 anno.	\bun anno\b
+Tra 1 settimana.	\buna settimana\b
+1 ora e 1 minuto.	\bun'ora\b
+# 0.2.0: regola allineata all'app Android (Voci Okubai 0.8.13): "USD 30" si legge "trenta dòllari"
+USD 30.	trenta dòllari
+Sono le 14:05.	quattórdici e cinque
+1 euro.	\bun èuro\b
+Il 1° gennaio.	primo gennaio
+Fine.	Fine
+Il sig. Rossi.	signor Rossi
+Mele, pere, ecc.	eccetera
+Il n. 5.	nùmero cinque
+Il 50° anniversario.	cinquantèsimo

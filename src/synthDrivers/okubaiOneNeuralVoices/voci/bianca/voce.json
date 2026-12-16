@@ -1,0 +1,11 @@
+{
+ "formato": 1,
+ "id": "bianca",
+ "nome": "Bianca",
+ "genere": "femminile",
+ "lingua": "it_IT",
+ "modello": "it_IT-bianca-medium",
+ "banca": "bianca.bin",
+ "versione": "0.4.0",
+ "fattore_velocita": 1.14
+}

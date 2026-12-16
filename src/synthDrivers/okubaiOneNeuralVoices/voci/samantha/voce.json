@@ -1,0 +1,11 @@
+{
+ "formato": 1,
+ "id": "samantha",
+ "nome": "Samantha",
+ "genere": "femminile",
+ "lingua": "it_IT",
+ "modello": "it_IT-samantha-medium",
+ "banca": "samantha.bin",
+ "versione": "0.4.0",
+ "fattore_velocita": 1.31
+}
